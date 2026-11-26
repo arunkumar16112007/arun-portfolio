@@ -1,0 +1,964 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arun Kumar  | Computer Science Student & Cloud Enthusiast</title>
+  <meta name="description" content="Personal portfolio of Arun Kumar , a Computer Science Engineering student specializing in software development, cloud computing with AWS S3 & CloudFront, and practical AI applications.">
+  <meta name="author" content="Arun Kumar ">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%23FFFFFF'>⚡</text></svg>">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Background Glow Effects -->
+  <div class="ambient-glow ambient-glow-top" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow-mid" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow-bottom" aria-hidden="true"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="Arun Kumar Portfolio Home">
+        <span class="logo-text">ARUN</span>
+        <span class="logo-dot"></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="Arun_Kumar_S_Resume.pdf" class="btn btn-sm btn-outline" download="Arun_Kumar_S_Resume.pdf" title="Download Arun's Resume (PDF)">
+          <i class="fa-solid fa-file-arrow-down"></i>
+          <span>Resume</span>
+        </a>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="home">
+      <div class="hero-container">
+        <!-- Left: 3D Rotating Bitmoji Character -->
+        <div class="hero-visual-col">
+          <div class="avatar-card bitmoji-card" id="bitmoji-card">
+            <div class="avatar-spotlight bitmoji-spotlight" aria-hidden="true"></div>
+            <div class="bitmoji-3d-stage" id="bitmoji-stage">
+              <div class="bitmoji-rotator" id="bitmoji-rotator">
+                <div class="bitmoji-rim-glow" aria-hidden="true"></div>
+                <div class="bitmoji-inner-frame">
+                  <img src="assets/images/arun-bitmoji.jpg" alt="Arun Kumar - 3D Character Avatar" class="bitmoji-avatar-img" id="bitmoji-img">
+                </div>
+                <div class="bitmoji-sheen" aria-hidden="true"></div>
+              </div>
+            </div>
+            <div class="avatar-badge">
+              <span class="status-indicator"></span>
+              <span class="badge-text">Available for Cloud & SWE Opportunities</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Introduction & Actions -->
+        <div class="hero-content-col">
+          <div class="hero-tag">
+            <i class="fa-solid fa-code"></i>
+            <span>Portfolio Profile</span>
+          </div>
+
+          <h1 class="hero-title">
+            Arun Kumar <span class="highlight-text">S</span>
+          </h1>
+
+          <div class="hero-role-wrapper">
+            <span class="role-prefix">I am a </span>
+            <span class="animated-role" id="animated-role">Computer Science Engineering Student</span>
+            <span class="cursor" aria-hidden="true">|</span>
+          </div>
+
+          <p class="hero-bio">
+            Passionate about building practical software, learning core AWS cloud services, and solving real-world challenges. Currently expanding my expertise through hands-on cloud deployment, secure static architectures, and scalable web solutions.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+            <a href="Arun_Kumar_S_Resume.pdf" class="btn btn-outline" download="Arun_Kumar_S_Resume.pdf">
+              <i class="fa-solid fa-download"></i>
+              <span>Download Resume</span>
+            </a>
+          </div>
+
+          <div class="hero-socials">
+            <span class="social-label">Connect:</span>
+            <div class="social-links">
+              <a href="https://github.com/arunkumar16112007" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Arun Kumar's GitHub Profile">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/arun-kumar-928a41421/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Arun Kumar's LinkedIn Profile">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a href="mailto:arunkumar16112007@gmail.com" class="social-btn" aria-label="Send Email to Arun Kumar">
+                <i class="fa-solid fa-envelope"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section about-section" id="about">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle"><i class="fa-solid fa-circle-user"></i> Background</span>
+          <h2 class="section-title">About <span class="highlight-text">Me</span></h2>
+          <div class="title-bar"></div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card main-summary-card">
+            <h3 class="card-heading">
+              <i class="fa-solid fa-quote-left accent-icon"></i>
+              Passionate Learner & Future Cloud Engineer
+            </h3>
+            <p class="card-text">
+              I am a Computer Science and Engineering undergraduate student passionate about technology, software development, and solving real-world problems. I enjoy learning modern technologies, building practical web applications, and continually sharpening my programming and problem-solving abilities.
+            </p>
+            <p class="card-text">
+              My main career ambition is to develop into a skilled Software Engineer with dedicated expertise in Cloud Computing, AWS architectures, and DevOps practices. I aim to contribute to meaningful software systems and grow into an impactful engineering professional.
+            </p>
+
+            <div class="highlights-grid">
+              <div class="highlight-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                  <span class="highlight-label">Location</span>
+                  <span class="highlight-val">Coimbatore, Tamil Nadu, India</span>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <div>
+                  <span class="highlight-label">Degree</span>
+                  <span class="highlight-val">B.E. in Computer Science & Eng.</span>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <i class="fa-solid fa-calendar-check"></i>
+                <div>
+                  <span class="highlight-label">Academic Status</span>
+                  <span class="highlight-val">2nd Year (4th Sem) • Class of 2029</span>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <i class="fa-solid fa-briefcase"></i>
+                <div>
+                  <span class="highlight-label">Current Role</span>
+                  <span class="highlight-val">Cloud Computing & AWS Intern</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-card interests-card">
+            <h3 class="card-heading">
+              <i class="fa-solid fa-compass accent-icon"></i>
+              Core Interests & Future Horizons
+            </h3>
+            <p class="card-subtext">Key domains I am actively exploring and applying through hands-on projects:</p>
+            
+            <div class="interest-tags">
+              <div class="interest-tag">
+                <i class="fa-solid fa-cloud"></i>
+                <span>Cloud Computing (AWS)</span>
+              </div>
+              <div class="interest-tag">
+                <i class="fa-solid fa-brain"></i>
+                <span>Artificial Intelligence</span>
+              </div>
+              <div class="interest-tag">
+                <i class="fa-solid fa-network-wired"></i>
+                <span>Retrieval-Augmented Gen (RAG)</span>
+              </div>
+              <div class="interest-tag">
+                <i class="fa-solid fa-code"></i>
+                <span>Software Development</span>
+              </div>
+              <div class="interest-tag">
+                <i class="fa-solid fa-gears"></i>
+                <span>Automation & DevOps</span>
+              </div>
+            </div>
+
+            <div class="ethos-box">
+              <i class="fa-solid fa-shield-halved"></i>
+              <p>Committed to honest engineering: Building real, testable software solutions and acquiring genuine cloud proficiencies without shortcuts.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS SECTION -->
+    <section class="section skills-section" id="skills">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle"><i class="fa-solid fa-microchip"></i> Capabilities</span>
+          <h2 class="section-title">Technical <span class="highlight-text">Skills</span></h2>
+          <div class="title-bar"></div>
+          <p class="section-desc">Technologies, languages, and tools I have actively learned and worked with.</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Programming Languages -->
+          <div class="skill-category-card">
+            <div class="cat-header">
+              <div class="cat-icon-wrap"><i class="fa-solid fa-code"></i></div>
+              <h3>Programming Languages</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item">
+                <i class="fa-brands fa-java skill-icon"></i>
+                <div class="skill-meta">
+                  <span class="skill-name">Java</span>
+                  <span class="skill-tag">Basics / OOP</span>
+                </div>
+              </div>
+              <div class="skill-item">
+                <i class="fa-brands fa-js skill-icon"></i>
+                <div class="skill-meta">
+                  <span class="skill-name">JavaScript</span>
+                  <span class="skill-tag">ES6+ / Web Scripts</span>
+                </div>
+              </div>
+              <div class="skill-item">
+                <i class="fa-brands fa-python skill-icon"></i>
+                <div class="skill-meta">
+                  <span class="skill-name">Python</span>
+                  <span class="skill-tag">Basics / Scripting</span>
+                </div>
+              </div>
+              <div class="skill-item">
+                <i class="fa-solid fa-database skill-icon"></i>
+                <div class="skill-meta">
+                  <span class="skill-name">SQL</span>
+                  <span class="skill-tag">Relational Queries</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Frontend Development -->
+          <div class="skill-category-card">
+            <div class="cat-header">
+              <div class="cat-icon-wrap"><i class="fa-solid fa-laptop-code"></i></div>
+              <h3>Frontend Technologies</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item">
+                <i class="fa-brands fa-html5 skill-icon"></i>
+                <div class="skill-meta">
+                  <span class="skill-name">HTML5</span>
+                  <span class="skill-tag">Semantic Structure</span>
+                </div>
+              </div>
+              <div class="skill-item">
+                <i class="fa-brands fa-css3-alt skill-icon"></i>
+                <div class="skill-meta">
+                  <span class="skill-name">CSS3</span>
+                  <span class="skill-tag">Flexbox / Grid / Animation</span>
+                </div>
+              </div>
+              <div class="skill-item">
+                <i class="fa-solid fa-mobile-screen skill-icon"></i>
+                <div class="skill-meta">
+                  <span class="skill-name">Responsive Design</span>
+                  <span class="skill-tag">Mobile-First UI</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cloud & DevOps -->
+          <div class="skill-category-card">
+            <div class="cat-header">
+              <div class="cat-icon-wrap"><i class="fa-solid fa-cloud"></i></div>
+              <h3>Cloud & DevOps</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item highlight-border">
+                <i class="fa-brands fa-aws skill-icon"></i>
+                <div class="skill-meta">
+                  <span class="skill-name">Amazon Web Services</span>
+                  <span class="skill-tag status-learning">Currently Learning: S3 & CloudFront</span>
+                </div>
+              </div>
+              <div class="skill-item">
+                <i class="fa-brands fa-git-alt skill-icon"></i>
+                <div class="skill-meta">
+                  <span class="skill-name">Git</span>
+                  <span class="skill-tag">Version Control</span>
+                </div>
+              </div>
+              <div class="skill-item">
+                <i class="fa-brands fa-github skill-icon"></i>
+                <div class="skill-meta">
+                  <span class="skill-name">GitHub</span>
+                  <span class="skill-tag">Repositories & Collaboration</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Databases -->
+          <div class="skill-category-card">
+            <div class="cat-header">
+              <div class="cat-icon-wrap"><i class="fa-solid fa-server"></i></div>
+              <h3>Databases</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item">
+                <i class="fa-solid fa-leaf skill-icon"></i>
+                <div class="skill-meta">
+                  <span class="skill-name">MongoDB</span>
+                  <span class="skill-tag">NoSQL Document Store</span>
+                </div>
+              </div>
+              <div class="skill-item">
+                <i class="fa-solid fa-table skill-icon"></i>
+                <div class="skill-meta">
+                  <span class="skill-name">MySQL</span>
+                  <span class="skill-tag">RDBMS & Schema Design</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools & Platforms -->
+          <div class="skill-category-card skill-card-wide">
+            <div class="cat-header">
+              <div class="cat-icon-wrap"><i class="fa-solid fa-toolbox"></i></div>
+              <h3>Development Tools & Platforms</h3>
+            </div>
+            <div class="skill-items tools-layout">
+              <div class="skill-item">
+                <i class="fa-solid fa-code-compare skill-icon"></i>
+                <div class="skill-meta">
+                  <span class="skill-name">VS Code</span>
+                  <span class="skill-tag">Primary Code Editor</span>
+                </div>
+              </div>
+              <div class="skill-item">
+                <i class="fa-solid fa-file-code skill-icon"></i>
+                <div class="skill-meta">
+                  <span class="skill-name">Google Colab</span>
+                  <span class="skill-tag">Python & Data Notebooks</span>
+                </div>
+              </div>
+              <div class="skill-item">
+                <i class="fa-solid fa-wand-magic-sparkles skill-icon"></i>
+                <div class="skill-meta">
+                  <span class="skill-name">Antigravity</span>
+                  <span class="skill-tag">Agentic Engineering</span>
+                </div>
+              </div>
+              <div class="skill-item">
+                <i class="fa-solid fa-hard-drive skill-icon"></i>
+                <div class="skill-meta">
+                  <span class="skill-name">XAMPP</span>
+                  <span class="skill-tag">Local Stack Environment</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS SECTION -->
+    <section class="section projects-section" id="projects">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle"><i class="fa-solid fa-diagram-project"></i> Portfolio Works</span>
+          <h2 class="section-title">Featured <span class="highlight-text">Projects</span></h2>
+          <div class="title-bar"></div>
+          <p class="section-desc">Real, actively developed projects demonstrating software architecture, interactive safety mapping, and cloud deployment.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- PROJECT 1: SafePath AI -->
+          <article class="project-card">
+            <div class="project-media-wrap">
+              <img src="assets/images/safepath-hero-banner.jpg" alt="SafePath AI Landing and Route Intelligence Interface" class="project-img" loading="lazy">
+              <div class="project-overlay">
+                <button class="preview-btn" onclick="openGallery('safepath')" aria-label="Open SafePath AI gallery">
+                  <i class="fa-solid fa-magnifying-glass-plus"></i>
+                  <span>Inspect Genuine Screenshots (12 Screens)</span>
+                </button>
+              </div>
+              <div class="card-badges">
+                <span class="p-badge badge-team">
+                  <i class="fa-solid fa-users"></i> Team Project
+                </span>
+                <span class="p-badge badge-warning">
+                  <i class="fa-solid fa-screwdriver-wrench"></i> Prototype – Ongoing
+                </span>
+                <span class="p-badge badge-accent">
+                  <i class="fa-solid fa-newspaper"></i> IJARPR Accepted
+                </span>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-header">
+                <h3 class="project-title">SafePath AI – AI-Powered Safety Navigation System</h3>
+                <span class="project-team-tag"><i class="fa-solid fa-people-group"></i> Collaborative Team Project • UI, Navigation & Safety Modules Contributor</span>
+              </div>
+
+              <p class="project-desc">
+                Developed collaboratively as a team project, SafePath AI is an intelligent safety navigation and situational awareness system designed to help travelers make informed, safer transit choices. Rather than computing routes based purely on distance or travel time, SafePath AI aggregates verified crime records, municipal street lighting conditions, CCTV coverage, and proximity to 24/7 verified emergency services.
+              </p>
+
+              <div class="project-specs">
+                <div class="spec-group">
+                  <span class="spec-label">Team Contribution & Role Disclosure:</span>
+                  <div class="contribution-box">
+                    <i class="fa-solid fa-user-check text-accent"></i>
+                    <p>
+                      <strong>Arun's Specific Contribution:</strong> Co-developed the interactive frontend interface, designed the safety navigation controls and Leaflet map integration (including route corridor displays between Sri Sakthi Institute and Coimbatore hubs), contributed to the 24/7 emergency services directory modules, and collaborated on project documentation and journal publication reporting. <em>(Not developed as a solo project).</em>
+                    </p>
+                  </div>
+                </div>
+
+                <div class="spec-group">
+                  <span class="spec-label">Core Implemented Features:</span>
+                  <ul class="spec-list">
+                    <li><i class="fa-solid fa-check text-accent"></i> 3-Route intelligence comparison (Safest Route, Moderate, and Elevated Risk corridors).</li>
+                    <li><i class="fa-solid fa-check text-accent"></i> Live crime radar proximity scanner connected to verified police & news feeds.</li>
+                    <li><i class="fa-solid fa-check text-accent"></i> 1-Tap National Emergency helplines (112, 100, 108, 101, 1091) and localized 5km hospital/police locator.</li>
+                    <li><i class="fa-solid fa-check text-accent"></i> Community safety incident reporting with live map coordinate pinning and severity classification.</li>
+                  </ul>
+                </div>
+
+                <div class="spec-group">
+                  <span class="spec-label">Technologies Used:</span>
+                  <div class="tech-tags">
+                    <span class="tech-tag">HTML5 / CSS3</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">Node.js</span>
+                    <span class="tech-tag">Express.js</span>
+                    <span class="tech-tag">MongoDB</span>
+                    <span class="tech-tag">Mongoose</span>
+                    <span class="tech-tag">Leaflet Maps</span>
+                    <span class="tech-tag">Nominatim API</span>
+                  </div>
+                </div>
+
+                <div class="spec-group">
+                  <span class="spec-label">Research Acceptance:</span>
+                  <div class="research-callout">
+                    <i class="fa-solid fa-certificate text-accent"></i>
+                    <span>Paper accepted for publication in <strong>IJARPR</strong> (Vol. 3, Issue 10 • Certificate No: <code>IJARPR 101299-1</code> • ISSN: <code>3049-0103</code>)</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-footer">
+                <button class="btn btn-sm btn-primary" onclick="openGallery('safepath')">
+                  <i class="fa-solid fa-images"></i>
+                  <span>Inspect UI Gallery (12 Screens)</span>
+                </button>
+                <button class="btn btn-sm btn-outline" onclick="openGallery('paper')">
+                  <i class="fa-solid fa-award"></i>
+                  <span>View Paper Certificate</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 2: AWS S3 + CloudFront Deployment -->
+          <article class="project-card">
+            <div class="project-media-wrap cloud-media-wrap">
+              <div class="cloud-arch-visual">
+                <div class="arch-node arch-s3">
+                  <i class="fa-solid fa-bucket text-accent"></i>
+                  <span>Amazon S3</span>
+                  <small>Static Origin</small>
+                </div>
+                <div class="arch-arrow">
+                  <i class="fa-solid fa-shield-halved"></i>
+                  <span>OAC / TLS</span>
+                  <div class="pulse-line"></div>
+                </div>
+                <div class="arch-node arch-cf">
+                  <i class="fa-solid fa-network-wired text-accent"></i>
+                  <span>CloudFront</span>
+                  <small>Edge CDN</small>
+                </div>
+                <div class="arch-arrow">
+                  <i class="fa-solid fa-lock text-accent"></i>
+                  <span>HTTPS</span>
+                  <div class="pulse-line"></div>
+                </div>
+                <div class="arch-node arch-client">
+                  <i class="fa-solid fa-globe text-accent"></i>
+                  <span>Worldwide</span>
+                  <small>Fast Delivery</small>
+                </div>
+              </div>
+
+              <div class="card-badges">
+                <span class="p-badge badge-warning">
+                  <i class="fa-solid fa-spinner fa-spin"></i> In Progress
+                </span>
+                <span class="p-badge badge-accent">
+                  <i class="fa-brands fa-aws"></i> Internship Project
+                </span>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-header">
+                <h3 class="project-title">AWS S3 + CloudFront – Secure Static Portfolio Deployment</h3>
+                <span class="project-team-tag"><i class="fa-solid fa-user-check"></i> Independent Project • Main Crafts Technology Internship</span>
+              </div>
+
+              <p class="project-desc">
+                A foundational cloud hosting initiative focused on deploying this modern responsive portfolio website into production cloud infrastructure. Demonstrates zero-server static hosting architectures, high-performance edge caching, and TLS security via Amazon Web Services.
+              </p>
+
+              <div class="project-specs">
+                <div class="spec-group">
+                  <span class="spec-label">Key Implementation Goals:</span>
+                  <ul class="spec-list">
+                    <li><i class="fa-solid fa-check text-accent"></i> Static website hosting on Amazon S3 object storage.</li>
+                    <li><i class="fa-solid fa-check text-accent"></i> Global content acceleration and edge caching via Amazon CloudFront CDN.</li>
+                    <li><i class="fa-solid fa-check text-accent"></i> Enforcing HTTPS protocol for secure, authenticated browser delivery.</li>
+                    <li><i class="fa-solid fa-check text-accent"></i> Version control, reproducible assets, and GitHub repository integration.</li>
+                  </ul>
+                </div>
+
+                <div class="spec-group">
+                  <span class="spec-label">Technologies Used:</span>
+                  <div class="tech-tags">
+                    <span class="tech-tag">AWS S3</span>
+                    <span class="tech-tag">AWS CloudFront</span>
+                    <span class="tech-tag">HTTPS / TLS</span>
+                    <span class="tech-tag">HTML5 / CSS3</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">Git & GitHub</span>
+                  </div>
+                </div>
+
+                <div class="spec-group">
+                  <span class="spec-label">Deployment Roadmap Status:</span>
+                  <div class="cloud-steps-progress">
+                    <div class="step-prog completed"><i class="fa-solid fa-circle-check"></i> Codebase Build</div>
+                    <div class="step-prog active"><i class="fa-solid fa-spinner fa-spin"></i> Git Repository</div>
+                    <div class="step-prog pending"><i class="fa-regular fa-circle"></i> S3 Upload</div>
+                    <div class="step-prog pending"><i class="fa-regular fa-circle"></i> CloudFront HTTPS</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-footer">
+                <button class="btn btn-sm btn-outline disabled-btn" title="Will be activated upon GitHub push" disabled>
+                  <i class="fa-brands fa-github"></i>
+                  <span>GitHub Repo (Stage 5)</span>
+                </button>
+                <button class="btn btn-sm btn-outline disabled-btn" title="Will be activated upon AWS deployment" disabled>
+                  <i class="fa-solid fa-satellite-dish"></i>
+                  <span>Live CDN URL (Stage 6)</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section class="section education-section" id="education">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle"><i class="fa-solid fa-graduation-cap"></i> Academic Pathway</span>
+          <h2 class="section-title">Education <span class="highlight-text">History</span></h2>
+          <div class="title-bar"></div>
+        </div>
+
+        <div class="timeline">
+          <!-- College -->
+          <div class="timeline-item">
+            <div class="timeline-marker">
+              <i class="fa-solid fa-university"></i>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-period">Expected Graduation: 2029</span>
+                <span class="timeline-status-badge badge-active">Currently Pursuing</span>
+              </div>
+              <h3 class="inst-title">Sri Shakthi Institute of Engineering and Technology</h3>
+              <h4 class="degree-title">Bachelor of Engineering (B.E.) – Computer Science and Engineering</h4>
+              <p class="timeline-details">
+                Currently in Second Year (Fourth Semester). Focusing on data structures, programming fundamentals, web architectures, and cloud foundations.
+              </p>
+              <div class="timeline-tags">
+                <span class="t-tag"><i class="fa-solid fa-location-dot"></i> Coimbatore, Tamil Nadu</span>
+                <span class="t-tag"><i class="fa-solid fa-laptop-code"></i> Department of CSE</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- School -->
+          <div class="timeline-item">
+            <div class="timeline-marker">
+              <i class="fa-solid fa-school"></i>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-period">Secondary & Higher Secondary</span>
+                <span class="timeline-status-badge badge-done">Completed</span>
+              </div>
+              <h3 class="inst-title">Zamindar Higher Secondary School</h3>
+              <h4 class="degree-title">State Board Academic Education</h4>
+              <p class="timeline-details">
+                Built strong foundational strengths in mathematics and science with disciplined academic performance.
+              </p>
+              <div class="scores-grid">
+                <div class="score-badge">
+                  <span class="score-label">Class 12 Score</span>
+                  <span class="score-num">87.83%</span>
+                </div>
+                <div class="score-badge">
+                  <span class="score-label">Class 10 Score</span>
+                  <span class="score-num">92.6%</span>
+                </div>
+              </div>
+              <div class="timeline-tags">
+                <span class="t-tag"><i class="fa-solid fa-location-dot"></i> Thuraiyur, Tamil Nadu</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & CERTIFICATIONS SECTION -->
+    <section class="section exp-section" id="experience">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle"><i class="fa-solid fa-award"></i> Verification & Milestones</span>
+          <h2 class="section-title">Experience & <span class="highlight-text">Achievements</span></h2>
+          <div class="title-bar"></div>
+        </div>
+
+        <div class="exp-grid">
+          <!-- Internship -->
+          <div class="exp-card highlight-glow">
+            <div class="exp-badge-corner">
+              <span>Ongoing Internship</span>
+            </div>
+            <div class="exp-icon-wrap">
+              <i class="fa-solid fa-briefcase"></i>
+            </div>
+            <div class="exp-content">
+              <span class="exp-company">Main Crafts Technology</span>
+              <h3 class="exp-role">Cloud Computing & AWS Intern</h3>
+              <span class="exp-duration"><i class="fa-regular fa-clock"></i> Currently Ongoing • First Internship</span>
+              
+              <ul class="exp-bullet-list">
+                <li>Learning cloud computing principles and core AWS cloud services.</li>
+                <li>Architecting a responsive static portfolio utilizing HTML5, CSS3, and JavaScript.</li>
+                <li>Learning and applying Amazon S3 for static cloud hosting.</li>
+                <li>Configuring Amazon CloudFront for high-speed edge distribution and content caching.</li>
+                <li>Studying HTTPS security, TLS certificate configurations, and Git/GitHub version management.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- NPTEL Certification -->
+          <div class="exp-card cert-card cert-card-visual">
+            <div class="exp-badge-corner badge-silver">
+              <span>Elite + Silver</span>
+            </div>
+            
+            <div class="cert-preview-wrap" onclick="openGallery('nptel')" title="Click to view full NPTEL Certificate">
+              <img src="assets/images/nptel-cloud-computing-certificate.jpg" alt="NPTEL Cloud Computing Certificate awarded to Arun Kumar by IIT Kharagpur" class="cert-preview-img" loading="lazy">
+              <div class="cert-preview-overlay">
+                <i class="fa-solid fa-magnifying-glass-plus"></i>
+                <span>Enlarge Certificate</span>
+              </div>
+            </div>
+
+            <div class="exp-content">
+              <span class="exp-company">NPTEL • Indian Institute of Technology Kharagpur</span>
+              <h3 class="exp-role">Cloud Computing Certification</h3>
+              <div class="cert-score-banner">
+                <div class="score-row">
+                  <span class="score-highlight">Score: 85%</span>
+                  <span class="cert-distinction"><i class="fa-solid fa-medal"></i> Elite + Silver</span>
+                </div>
+                <div class="cert-subbreakdown">
+                  <span>Online Assignments: <strong>25/25</strong></span>
+                  <span>Proctored Exam: <strong>60/75</strong></span>
+                </div>
+              </div>
+              <p class="exp-text">
+                12-week intensive course funded by the Ministry of Education, Govt. of India. Certified in cloud virtualization, resource allocation, and distributed architectures.
+              </p>
+              <div class="cert-action-row">
+                <button class="btn btn-xs btn-primary" onclick="openGallery('nptel')">
+                  <i class="fa-solid fa-certificate"></i> View Certificate
+                </button>
+                <code class="cert-roll">Roll: NPTEL26CS150S668401973</code>
+              </div>
+            </div>
+          </div>
+
+          <!-- Research Publication -->
+          <div class="exp-card research-card cert-card-visual">
+            <div class="exp-badge-corner badge-accepted">
+              <span>Paper Accepted</span>
+            </div>
+
+            <div class="cert-preview-wrap" onclick="openGallery('paper')" title="Click to view official IJARPR Acceptance & Publication Certificate">
+              <img src="assets/images/ijarpr-acceptance-certificate.jpg" alt="Certificate of Acceptance and Publication awarded to Arun Kumar S by IJARPR" class="cert-preview-img" loading="lazy">
+              <div class="cert-preview-overlay">
+                <i class="fa-solid fa-magnifying-glass-plus"></i>
+                <span>Enlarge Certificate</span>
+              </div>
+            </div>
+
+            <div class="exp-content">
+              <span class="exp-company">International Journal of Advance Research Publication and Reviews (IJARPR)</span>
+              <h3 class="exp-role">SafePath AI – AI-Powered Safety Navigation System</h3>
+              <div class="research-reg-box">
+                <div class="reg-meta-row">
+                  <span class="reg-label">Certificate No:</span>
+                  <code class="reg-code">IJARPR 101299-1</code>
+                </div>
+                <div class="reg-meta-row">
+                  <span class="reg-label">ISSN:</span>
+                  <code class="reg-code">3049-0103</code>
+                </div>
+              </div>
+              <p class="exp-text">
+                Official Certificate of Acceptance & Publication awarded to <strong>Arun Kumar S</strong> for research on intelligent safety routing and emergency response integration (Volume 3, Issue 10).
+              </p>
+              <div class="cert-action-row">
+                <button class="btn btn-xs btn-primary" onclick="openGallery('paper')">
+                  <i class="fa-solid fa-file-circle-check"></i> View Acceptance Proof
+                </button>
+                <span class="paper-date"><i class="fa-regular fa-calendar-check"></i> 29-10-2026</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact-section" id="contact">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle"><i class="fa-solid fa-paper-plane"></i> Get In Touch</span>
+          <h2 class="section-title">Contact <span class="highlight-text">Me</span></h2>
+          <div class="title-bar"></div>
+          <p class="section-desc">Have a question, feedback, or a potential cloud/software opportunity? Feel free to reach out directly.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Channels -->
+          <div class="contact-info-panel">
+            <h3 class="panel-heading">Direct Channels</h3>
+            <p class="panel-desc">You can contact me directly through email, LinkedIn, or explore my code on GitHub:</p>
+
+            <div class="contact-channel-list">
+              <a href="mailto:arunkumar16112007@gmail.com" class="channel-item">
+                <div class="channel-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div class="channel-details">
+                  <span class="channel-title">Email</span>
+                  <span class="channel-val">arunkumar16112007@gmail.com</span>
+                </div>
+                <i class="fa-solid fa-arrow-up-right-from-square channel-arrow"></i>
+              </a>
+
+              <a href="https://www.linkedin.com/in/arun-kumar-928a41421/" target="_blank" rel="noopener noreferrer" class="channel-item">
+                <div class="channel-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                <div class="channel-details">
+                  <span class="channel-title">LinkedIn</span>
+                  <span class="channel-val">linkedin.com/in/arun-kumar-928a41421</span>
+                </div>
+                <i class="fa-solid fa-arrow-up-right-from-square channel-arrow"></i>
+              </a>
+
+              <a href="https://github.com/arunkumar16112007" target="_blank" rel="noopener noreferrer" class="channel-item">
+                <div class="channel-icon"><i class="fa-brands fa-github"></i></div>
+                <div class="channel-details">
+                  <span class="channel-title">GitHub</span>
+                  <span class="channel-val">github.com/arunkumar16112007</span>
+                </div>
+                <i class="fa-solid fa-arrow-up-right-from-square channel-arrow"></i>
+              </a>
+
+              <div class="channel-item static-channel">
+                <div class="channel-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div class="channel-details">
+                  <span class="channel-title">Location</span>
+                  <span class="channel-val">Coimbatore, Tamil Nadu, India</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-panel">
+            <h3 class="panel-heading">Send a Message</h3>
+            <p class="panel-desc">Fill in the fields below. On submission, this form validates your input and drafts an email in your default client with your pre-filled message.</p>
+
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name">Your Name <span class="required">*</span></label>
+                  <input type="text" id="contact-name" name="name" class="form-input" placeholder="e.g. John Doe" required autocomplete="name">
+                  <span class="input-error" id="name-error">Please enter your name.</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-email">Your Email <span class="required">*</span></label>
+                  <input type="email" id="contact-email" name="email" class="form-input" placeholder="e.g. john@example.com" required autocomplete="email">
+                  <span class="input-error" id="email-error">Please enter a valid email address.</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject">Subject <span class="required">*</span></label>
+                <input type="text" id="contact-subject" name="subject" class="form-input" placeholder="e.g. Opportunity / SafePath AI Discussion" required>
+                <span class="input-error" id="subject-error">Please provide a subject.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message <span class="required">*</span></label>
+                <textarea id="contact-message" name="message" rows="5" class="form-input form-textarea" placeholder="Write your message here..." required></textarea>
+                <span class="input-error" id="message-error">Please write a message.</span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                <i class="fa-solid fa-paper-plane"></i>
+                <span>Compose Email Message</span>
+              </button>
+
+              <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo">
+            <span class="logo-text">ARUN</span>
+            <span class="logo-dot">.</span>
+          </a>
+          <p class="footer-tagline">
+            Computer Science Engineering Student • Cloud & DevOps Enthusiast
+          </p>
+        </div>
+
+        <div class="footer-social-group">
+          <a href="https://github.com/arunkumar16112007" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/arun-kumar-928a41421/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:arunkumar16112007@gmail.com" class="social-btn" aria-label="Email">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">
+          &copy; <span id="current-year">2026</span> <strong>Arun Kumar S</strong>. All rights reserved. Built for AWS S3 & CloudFront static hosting.
+        </p>
+        <a href="#home" class="back-to-top" id="back-to-top" aria-label="Scroll back to top">
+          <span>Back to Top</span>
+          <i class="fa-solid fa-chevron-up"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX / SCREENSHOT MODAL -->
+  <div class="modal-backdrop" id="gallery-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <h3 id="modal-title" class="modal-heading">SafePath AI – Interface Gallery</h3>
+          <span class="modal-counter" id="modal-counter">Image 1 of 7</span>
+        </div>
+        <button class="modal-close" id="modal-close" aria-label="Close dialog">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <button class="gallery-nav gallery-prev" id="gallery-prev" aria-label="Previous screenshot">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <div class="modal-image-container">
+          <img src="assets/images/safepath-hero-banner.jpg" alt="SafePath AI Screenshot" id="modal-img" class="modal-img">
+          <div class="modal-caption" id="modal-caption">SafePath AI – Platform Landing & Mission</div>
+        </div>
+        <button class="gallery-nav gallery-next" id="gallery-next" aria-label="Next screenshot">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+      </div>
+
+      <div class="modal-thumbnails" id="modal-thumbnails">
+        <!-- Thumbnails generated dynamically by script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Application Script -->
+  <script src="script.js"></script>
+</body>
+</html>
