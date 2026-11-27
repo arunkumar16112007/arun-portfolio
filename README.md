@@ -180,6 +180,42 @@ To satisfy the internship assignment requirements, follow these step-by-step AWS
 4. Take a screenshot of the **CloudFront Distribution Details** screen for internship submission.
 
 ---
+## Current AWS Deployment Status
+
+| Component | Status |
+|---|---|
+| Portfolio Development | Completed |
+| GitHub Repository | Completed |
+| AWS Amplify Hosting | Completed |
+| Amazon S3 Bucket Creation | Completed |
+| S3 Static Website Hosting | Completed |
+| S3 Bucket Policy Configuration | Completed |
+| S3 Website Testing | Completed |
+| CloudFront Configuration | Prepared |
+| CloudFront Deployment | Pending AWS Account Verification |
+| CloudFront HTTPS Testing | Pending |
+
+## AWS Infrastructure Details
+
+- S3 Bucket: `arun-portfolio-2026`
+- AWS Region: Asia Pacific (Mumbai)
+- Region Code: `ap-south-1`
+- Hosting Type: S3 Static Website Hosting
+- Index Document: `index.html`
+- Bucket Policy: Public Read Access
+- Planned CloudFront Distribution: `arun-portfolio-cdn`
+- Planned Origin Type: Custom S3 Website Origin
+
+## Live Website Links
+
+- **Amazon S3:** http://arun-portfolio-2026.s3-website.ap-south-1.amazonaws.com
+- **AWS Amplify:** https://main.d2uqfm4q5cl8s5.amplifyapp.com
+- **GitHub:** https://github.com/arunkumar16112007/arun-portfolio
+- **CloudFront HTTPS:** Pending AWS account verification.
+
+## Deployment Note
+
+Amazon S3 static website hosting has been successfully configured and tested. CloudFront deployment is temporarily blocked by an AWS account verification requirement. An AWS Support request has been submitted. The CloudFront HTTPS link will be updated after successful deployment.
 
 ## 📬 Contact Information
 
