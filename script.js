@@ -1,13 +1,12 @@
 /**
  * ARUN KUMAR S - PORTFOLIO INTERACTIVITY SCRIPT
- * Handles 3D Rotating Bitmoji Avatar, Dynamic Typewriter,
- * Navigation scrollspy, Modal Screenshot Gallery, and Validated Contact Mailer.
+ * Handles Dynamic Typewriter, Navigation scrollspy,
+ * Modal Screenshot Gallery, and Validated Contact Mailer.
  */
 
 document.addEventListener('DOMContentLoaded', () => {
   initTypewriter();
   initNavigation();
-  init3DBitmoji();
   initContactForm();
   initGalleryModal();
   initCurrentYear();
@@ -117,102 +116,7 @@ function initNavigation() {
 }
 
 /* ==========================================================================
-   3. 3D ROTATING BITMOJI CHARACTER WITH INTERACTIVE PERSPECTIVE
-   ========================================================================== */
-function init3DBitmoji() {
-  const rotator = document.getElementById('bitmoji-rotator');
-  const card = document.getElementById('bitmoji-card');
-  const sheen = document.querySelector('.bitmoji-sheen');
-  if (!rotator || !card) return;
-
-  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (prefersReducedMotion) {
-    rotator.style.transform = 'perspective(1200px) rotateY(0deg) rotateX(0deg)';
-    return;
-  }
-
-  // Interpolation state
-  let currentRotY = 0;
-  let currentRotX = 0;
-  let targetRotY = 0;
-  let targetRotX = 0;
-  let currentFloatY = 0;
-
-  let isHovered = false;
-  let startTime = performance.now();
-
-  // Pointer / Mouse Parallax
-  const handlePointerMove = (e) => {
-    const rect = card.getBoundingClientRect();
-    const clientX = e.touches ? e.touches[0].clientX : e.clientX;
-    const clientY = e.touches ? e.touches[0].clientY : e.clientY;
-
-    // Check if pointer is over the hero visual card
-    if (
-      clientX >= rect.left - 40 &&
-      clientX <= rect.right + 40 &&
-      clientY >= rect.top - 40 &&
-      clientY <= rect.bottom + 40
-    ) {
-      isHovered = true;
-      const normX = (clientX - rect.left) / rect.width - 0.5; // -0.5 to 0.5
-      const normY = (clientY - rect.top) / rect.height - 0.5; // -0.5 to 0.5
-
-      targetRotY = normX * 26; // max 13 deg Y rotation
-      targetRotX = -normY * 18; // max 9 deg X rotation
-    } else {
-      isHovered = false;
-    }
-  };
-
-  const handlePointerLeave = () => {
-    isHovered = false;
-  };
-
-  window.addEventListener('mousemove', handlePointerMove, { passive: true });
-  card.addEventListener('mouseleave', handlePointerLeave, { passive: true });
-  card.addEventListener('touchmove', handlePointerMove, { passive: true });
-  card.addEventListener('touchend', handlePointerLeave, { passive: true });
-
-  // Animation Loop
-  function animate(now) {
-    requestAnimationFrame(animate);
-
-    const elapsed = (now - startTime) / 1000;
-
-    // Ambient sinusoidal floating movement
-    const ambientRotY = Math.sin(elapsed * 0.9) * 7;
-    const ambientRotX = Math.cos(elapsed * 0.7) * 3.5;
-    const ambientFloat = Math.sin(elapsed * 1.4) * 6;
-
-    if (!isHovered) {
-      // Return gracefully to ambient oscillation
-      targetRotY = ambientRotY;
-      targetRotX = ambientRotX;
-    }
-
-    // Smooth linear interpolation (lerp)
-    currentRotY += (targetRotY - currentRotY) * 0.07;
-    currentRotX += (targetRotX - currentRotX) * 0.07;
-    currentFloatY += (ambientFloat - currentFloatY) * 0.08;
-
-    // Apply 3D perspective transform
-    rotator.style.transform = `perspective(1200px) translateY(${currentFloatY.toFixed(2)}px) rotateY(${currentRotY.toFixed(2)}deg) rotateX(${currentRotX.toFixed(2)}deg)`;
-
-    // Dynamic light sheen movement
-    if (sheen) {
-      const sheenAngle = 110 + currentRotY * 1.5;
-      const sheenOpacity = 0.5 + Math.abs(currentRotY) * 0.02;
-      sheen.style.background = `linear-gradient(${sheenAngle}deg, transparent 35%, rgba(255, 255, 255, 0.18) 50%, transparent 65%)`;
-      sheen.style.opacity = Math.min(sheenOpacity, 0.85);
-    }
-  }
-
-  requestAnimationFrame(animate);
-}
-
-/* ==========================================================================
-   4. VALIDATED CONTACT FORM (TRANSPARENT MAILTO CLIENT DISPATCH)
+   3. VALIDATED CONTACT FORM (TRANSPARENT MAILTO CLIENT DISPATCH)
    ========================================================================== */
 function initContactForm() {
   const form = document.getElementById('contact-form');

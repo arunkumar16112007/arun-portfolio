@@ -45,7 +45,9 @@
 }
 
 /* Base Reset & Box Sizing */
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -131,7 +133,12 @@ body {
 }
 
 /* Typography Helpers */
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: var(--font-heading);
   color: var(--color-primary-text);
   font-weight: 700;
@@ -370,11 +377,13 @@ a {
   border-radius: var(--radius-pill);
 }
 
-.nav-link:hover, .nav-link.active {
+.nav-link:hover,
+.nav-link.active {
   color: var(--color-hover-bg);
 }
 
-.nav-link:hover::after, .nav-link.active::after {
+.nav-link:hover::after,
+.nav-link.active::after {
   width: 100%;
 }
 
@@ -402,7 +411,7 @@ a {
 }
 
 /* ==========================================================================
-   HERO SECTION & 3D ROTATING BITMOJI
+   HERO SECTION & PROFILE PHOTOGRAPH
    ========================================================================== */
 .hero-section {
   min-height: 100vh;
@@ -423,13 +432,13 @@ a {
   align-items: center;
 }
 
-/* 3D Rotating Bitmoji Stage */
+/* Profile Photograph Frame */
 .hero-visual-col {
   display: flex;
   justify-content: center;
 }
 
-.avatar-card.bitmoji-card {
+.avatar-card.profile-card {
   width: 100%;
   max-width: 380px;
   background: linear-gradient(165deg, var(--color-secondary-bg) 0%, var(--color-primary-bg) 100%);
@@ -445,11 +454,11 @@ a {
   transition: border-color var(--transition-normal);
 }
 
-.avatar-card.bitmoji-card:hover {
+.avatar-card.profile-card:hover {
   border-color: var(--color-highlight);
 }
 
-.avatar-spotlight.bitmoji-spotlight {
+.avatar-spotlight.profile-spotlight {
   position: absolute;
   top: 45%;
   left: 50%;
@@ -463,10 +472,10 @@ a {
   z-index: 0;
 }
 
-.bitmoji-3d-stage {
-  perspective: 1200px;
-  width: 280px;
-  height: 320px;
+.profile-stage {
+  width: 270px;
+  max-width: 100%;
+  height: 330px;
   position: relative;
   z-index: 1;
   display: flex;
@@ -474,51 +483,54 @@ a {
   justify-content: center;
 }
 
-.bitmoji-rotator {
-  width: 260px;
-  height: 300px;
+.profile-frame-wrapper {
+  width: 266px;
+  max-width: 100%;
+  height: 326px;
   position: relative;
-  transform-style: preserve-3d;
-  will-change: transform;
   display: flex;
   align-items: center;
   justify-content: center;
   border-radius: 16px;
-  cursor: grab;
 }
 
-.bitmoji-rotator:active {
-  cursor: grabbing;
-}
-
-.bitmoji-rim-glow {
+.profile-rim-glow {
   position: absolute;
   inset: -2px;
   border-radius: 18px;
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.35), rgba(216, 216, 216, 0.1), rgba(69, 71, 75, 0.3));
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.28), rgba(216, 216, 216, 0.1), rgba(69, 71, 75, 0.35));
   z-index: -1;
   filter: blur(4px);
-  opacity: 0.8;
+  opacity: 0.75;
   transition: opacity var(--transition-normal);
 }
 
-.bitmoji-card:hover .bitmoji-rim-glow {
-  opacity: 1;
+.profile-card:hover .profile-rim-glow {
+  opacity: 0.95;
   filter: blur(6px);
 }
 
-.bitmoji-inner-frame {
+.profile-inner-frame {
   width: 100%;
   height: 100%;
   border-radius: 16px;
   overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.16);
   box-shadow: 0 16px 36px rgba(0, 0, 0, 0.8), 0 0 20px rgba(216, 216, 216, 0.08);
   position: relative;
-  background: var(--color-primary-bg);
+  background: var(--color-secondary-bg);
 }
 
-.bitmoji-avatar-img {
+.profile-inner-frame::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  box-shadow: inset 0 0 24px rgba(9, 11, 14, 0.14);
+  pointer-events: none;
+}
+
+.profile-avatar-img {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -526,18 +538,6 @@ a {
   display: block;
   user-select: none;
   -webkit-user-drag: none;
-  transform: scale(1.02);
-  transition: filter var(--transition-fast);
-}
-
-.bitmoji-sheen {
-  position: absolute;
-  inset: 0;
-  border-radius: 16px;
-  background: linear-gradient(110deg, transparent 35%, rgba(255, 255, 255, 0.15) 50%, transparent 65%);
-  pointer-events: none;
-  mix-blend-mode: overlay;
-  opacity: 0.6;
 }
 
 .avatar-badge {
@@ -565,8 +565,17 @@ a {
 }
 
 @keyframes pulse-white {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.5; transform: scale(0.85); }
+
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.5;
+    transform: scale(0.85);
+  }
 }
 
 /* Hero Content */
@@ -618,8 +627,15 @@ a {
 }
 
 @keyframes blink {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0; }
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0;
+  }
 }
 
 .hero-bio {
@@ -1131,9 +1147,20 @@ a {
 }
 
 @keyframes pulse-stream {
-  0% { transform: scaleX(0.4); opacity: 0.3; }
-  50% { transform: scaleX(1); opacity: 1; }
-  100% { transform: scaleX(0.4); opacity: 0.3; }
+  0% {
+    transform: scaleX(0.4);
+    opacity: 0.3;
+  }
+
+  50% {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+
+  100% {
+    transform: scaleX(0.4);
+    opacity: 0.3;
+  }
 }
 
 /* Finance Media Wrap (SpendWise AI) */
@@ -1939,7 +1966,8 @@ a {
   gap: 36px;
 }
 
-.contact-info-panel, .contact-form-panel {
+.contact-info-panel,
+.contact-form-panel {
   background: var(--color-card-bg);
   border: 1px solid var(--color-borders);
   border-radius: var(--radius-lg);
@@ -2468,18 +2496,18 @@ a {
     padding: 22px;
   }
 
-  .avatar-card.bitmoji-card {
+  .avatar-card.profile-card {
     max-width: 320px;
   }
 
-  .bitmoji-3d-stage {
-    width: 240px;
-    height: 270px;
+  .profile-stage {
+    width: 226px;
+    height: 280px;
   }
 
-  .bitmoji-rotator {
+  .profile-frame-wrapper {
     width: 220px;
-    height: 250px;
+    height: 274px;
   }
 
   .cloud-arch-visual {
@@ -2506,14 +2534,17 @@ a {
 
 /* Reduced Motion Support */
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
+
+  *,
+  *::before,
+  *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
 
-  .bitmoji-rotator {
+  .profile-frame-wrapper {
     transform: none !important;
     transition: none !important;
   }
